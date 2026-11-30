@@ -109,6 +109,13 @@
   "open": [
     {
       "repo": "apache/iceberg-python",
+      "number": 4532,
+      "title": "Align property helpers with Java's PropertyUtil",
+      "url": "https://github.com/apache/iceberg-python/pull/4532",
+      "date": "2026-11-30"
+    },
+    {
+      "repo": "apache/iceberg-python",
       "number": 4210,
       "title": "Fix row filter literals narrowed to old file types after type promotion",
       "url": "https://github.com/apache/iceberg-python/pull/4210",
