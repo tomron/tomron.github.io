@@ -109,6 +109,13 @@
   "open": [
     {
       "repo": "apache/iceberg-python",
+      "number": 4545,
+      "title": "Skip remove-properties commits that change nothing",
+      "url": "https://github.com/apache/iceberg-python/pull/4545",
+      "date": "2026-12-01"
+    },
+    {
+      "repo": "apache/iceberg-python",
       "number": 4532,
       "title": "Align property helpers with Java's PropertyUtil",
       "url": "https://github.com/apache/iceberg-python/pull/4532",
