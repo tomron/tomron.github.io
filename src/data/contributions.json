@@ -172,13 +172,6 @@
     },
     {
       "repo": "BerriAI/litellm",
-      "number": 43991,
-      "title": "fix(router): keep per-chunk response_cost after a streaming fallback",
-      "url": "https://github.com/BerriAI/litellm/pull/43991",
-      "date": "2026-10-01"
-    },
-    {
-      "repo": "BerriAI/litellm",
       "number": 43831,
       "title": "fix(bedrock): allow bedrock-websearch actions in web identity session policy",
       "url": "https://github.com/BerriAI/litellm/pull/43831",
