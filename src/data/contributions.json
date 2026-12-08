@@ -1,6 +1,13 @@
 {
   "merged": [
     {
+      "repo": "apache/iceberg-python",
+      "number": 4632,
+      "title": "Skip set-properties updates that change nothing",
+      "url": "https://github.com/apache/iceberg-python/pull/4632",
+      "date": "2026-12-07"
+    },
+    {
       "repo": "mozilla-ai/otari",
       "number": 3295,
       "title": "fix(mail): refuse an email address with a non-ASCII local part",
@@ -109,6 +116,13 @@
   "open": [
     {
       "repo": "Agenta-AI/agenta",
+      "number": 8988,
+      "title": "[chore] Build landing sections from Section and SectionTitle [AGE-4590]",
+      "url": "https://github.com/Agenta-AI/agenta/pull/8988",
+      "date": "2026-12-08"
+    },
+    {
+      "repo": "Agenta-AI/agenta",
       "number": 8966,
       "title": "[fix] Hide chat feedback thumbs from roles that cannot save them [AGE-4598]",
       "url": "https://github.com/Agenta-AI/agenta/pull/8966",
@@ -123,13 +137,6 @@
     },
     {
       "repo": "apache/iceberg-python",
-      "number": 4632,
-      "title": "Skip set-properties updates that change nothing",
-      "url": "https://github.com/apache/iceberg-python/pull/4632",
-      "date": "2026-12-06"
-    },
-    {
-      "repo": "apache/iceberg-python",
       "number": 4545,
       "title": "Skip remove-properties commits that change nothing",
       "url": "https://github.com/apache/iceberg-python/pull/4545",
@@ -141,13 +148,6 @@
       "title": "Align property helpers with Java's PropertyUtil",
       "url": "https://github.com/apache/iceberg-python/pull/4532",
       "date": "2026-11-30"
-    },
-    {
-      "repo": "apache/iceberg-python",
-      "number": 4210,
-      "title": "Fix row filter literals narrowed to old file types after type promotion",
-      "url": "https://github.com/apache/iceberg-python/pull/4210",
-      "date": "2026-10-30"
     },
     {
       "repo": "apache/iceberg-python",
