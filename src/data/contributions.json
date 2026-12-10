@@ -2,6 +2,13 @@
   "merged": [
     {
       "repo": "apache/iceberg-python",
+      "number": 4545,
+      "title": "Skip remove-properties commits that change nothing",
+      "url": "https://github.com/apache/iceberg-python/pull/4545",
+      "date": "2026-12-10"
+    },
+    {
+      "repo": "apache/iceberg-python",
       "number": 4632,
       "title": "Skip set-properties updates that change nothing",
       "url": "https://github.com/apache/iceberg-python/pull/4632",
@@ -134,13 +141,6 @@
       "title": "[AGE-4599] fix(API): Answer 422 when a template agent's model needs setup",
       "url": "https://github.com/Agenta-AI/agenta/pull/8965",
       "date": "2026-12-07"
-    },
-    {
-      "repo": "apache/iceberg-python",
-      "number": 4545,
-      "title": "Skip remove-properties commits that change nothing",
-      "url": "https://github.com/apache/iceberg-python/pull/4545",
-      "date": "2026-12-01"
     },
     {
       "repo": "apache/iceberg-python",
