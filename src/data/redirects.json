@@ -22,5 +22,13 @@
   {
     "from": "/tag/",
     "to": "/tags/"
+  },
+  {
+    "from": "/contact/",
+    "to": "/about/"
+  },
+  {
+    "from": "/contact-us/",
+    "to": "/about/"
   }
 ]
