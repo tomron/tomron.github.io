@@ -171,13 +171,6 @@
       "date": "2026-10-22"
     },
     {
-      "repo": "mlflow/mlflow",
-      "number": 26493,
-      "title": "Fix signature inferred from a list of lists rejecting its own input",
-      "url": "https://github.com/mlflow/mlflow/pull/26493",
-      "date": "2026-10-06"
-    },
-    {
       "repo": "BerriAI/litellm",
       "number": 44518,
       "title": "fix(otel): skip raw_gen_ai_request span when per-request message redaction applies",
