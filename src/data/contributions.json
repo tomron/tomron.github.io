@@ -150,13 +150,6 @@
       "date": "2026-11-30"
     },
     {
-      "repo": "docker/mcp-registry",
-      "number": 6087,
-      "title": "Add a report-only repository-status checker",
-      "url": "https://github.com/docker/mcp-registry/pull/6087",
-      "date": "2026-10-25"
-    },
-    {
       "repo": "stanfordnlp/dspy",
       "number": 10698,
       "title": "feat(PythonInterpreter): make the large-variable threshold configurable",
