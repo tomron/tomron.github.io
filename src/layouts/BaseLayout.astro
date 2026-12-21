@@ -351,6 +351,18 @@ const wmDomain = import.meta.env.PUBLIC_WEBMENTION_DOMAIN;
         color: var(--fg);
         font-weight: 600;
       }
+      @media (max-width: 33rem) {
+        .site-header .wrap {
+          flex-wrap: wrap;
+          gap: 0.35rem 0.8rem;
+          padding-block: 0.7rem;
+        }
+        .site-nav {
+          gap: 0.65rem;
+          flex-wrap: wrap;
+          font-size: 0.83rem;
+        }
+      }
       .theme-toggle {
         display: inline-flex;
         align-items: center;
@@ -426,6 +438,10 @@ const wmDomain = import.meta.env.PUBLIC_WEBMENTION_DOMAIN;
           <a
             href="/about/"
             aria-current={path === '/about/' ? 'page' : undefined}>About</a
+          >
+          <a
+            href="/books/"
+            aria-current={path === '/books/' ? 'page' : undefined}>Books</a
           >
           <a
             href="/search/"
