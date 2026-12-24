@@ -30,5 +30,9 @@
   {
     "from": "/contact-us/",
     "to": "/about/"
+  },
+  {
+    "from": "/2026/12/24/lego-one-box-three-generations/",
+    "to": "/2026/12/24/back-to-the-brick-notes-on-lego/"
   }
 ]
