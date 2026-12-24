@@ -1,5 +1,5 @@
 ---
-title: "LEGO: One Box, Three Generations"
+title: "Back to the Brick: Notes on LEGO"
 description: "Notes from the Acquired episode on LEGO: bricks that last for decades, adult fans and their kids, boys and girls, a history of near-collapses, the family that owns it, and a few lessons for development teams."
 pubDate: 2026-12-24T09:00:00.000Z
 permalink: "/2026/12/24/lego-one-box-three-generations/"
