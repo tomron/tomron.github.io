@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Share of new LEGO minifigures by gender, 2018 to 2022</title>
+  <desc id="d">Male minifigures fell from 60% in 2018 to 53% in 2022. Female minifigures rose from 32% to 37%. The rest were uncategorised. 2022 covers January to July.</desc>
+  <rect width="640" height="380" fill="#fcfcfb"/>
+  <text x="24" y="30" font-size="17" font-weight="bold" fill="#0b0b0b">Share of new minifigures by gender</text>
+  <text x="24" y="50" font-size="12.5" fill="#52514e">About 4,000 minifigures released 2018 to mid-2022. The rest are uncategorised.</text>
+  <!-- grid: y = 320 - v*3.5 -->
+  <g stroke="#e4e3df" stroke-width="1">
+    <line x1="70" y1="320" x2="560" y2="320" stroke="#b9b8b2"/>
+    <line x1="70" y1="250" x2="560" y2="250"/>
+    <line x1="70" y1="180" x2="560" y2="180"/>
+    <line x1="70" y1="110" x2="560" y2="110"/>
+  </g>
+  <g font-size="12" fill="#52514e" text-anchor="end">
+    <text x="60" y="324">0%</text>
+    <text x="60" y="254">20%</text>
+    <text x="60" y="184">40%</text>
+    <text x="60" y="114">60%</text>
+  </g>
+  <g font-size="12" fill="#52514e" text-anchor="middle">
+    <text x="100" y="342">2018</text>
+    <text x="205" y="342">2019</text>
+    <text x="310" y="342">2020</text>
+    <text x="415" y="342">2021</text>
+    <text x="520" y="342">2022*</text>
+  </g>
+  <!-- Male: 60,60,58,57,53 -->
+  <polyline fill="none" stroke="#2a78d6" stroke-width="2.5" stroke-linejoin="round" points="100,110 205,110 310,117 415,120.5 520,134.5"/>
+  <g fill="#2a78d6" stroke="#fcfcfb" stroke-width="2">
+    <circle cx="100" cy="110" r="5"/><circle cx="205" cy="110" r="5"/><circle cx="310" cy="117" r="5"/><circle cx="415" cy="120.5" r="5"/><circle cx="520" cy="134.5" r="5"/>
+  </g>
+  <!-- Female: 32,34,33,35,37 -->
+  <polyline fill="none" stroke="#eb6834" stroke-width="2.5" stroke-linejoin="round" points="100,208 205,201 310,204.5 415,197.5 520,190.5"/>
+  <g fill="#eb6834" stroke="#fcfcfb" stroke-width="2">
+    <circle cx="100" cy="208" r="5"/><circle cx="205" cy="201" r="5"/><circle cx="310" cy="204.5" r="5"/><circle cx="415" cy="197.5" r="5"/><circle cx="520" cy="190.5" r="5"/>
+  </g>
+  <g font-size="13" fill="#0b0b0b">
+    <text x="100" y="97" text-anchor="middle">60%</text>
+    <text x="100" y="228" text-anchor="middle">32%</text>
+    <text x="534" y="139"><tspan font-weight="bold">Male</tspan> 53%</text>
+    <text x="534" y="195"><tspan font-weight="bold">Female</tspan> 37%</text>
+  </g>
+  <text x="24" y="368" font-size="11" fill="#52514e">*2022 is January to July. Source: Brickranker, "Is LEGO sexist?" (2022).</text>
+</svg>
